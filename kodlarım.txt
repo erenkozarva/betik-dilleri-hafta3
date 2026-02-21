@@ -1,0 +1,86 @@
+def fibo(n):
+    if n==0:
+        return 1
+    if n==1:
+        return 1
+    else:
+        return fibo(n-1) + fibo(n-2)
+
+print(fibo(8))
+
+
+
+
+
+
+
+f = open('ali.txt',mode='r')
+print(f.read())
+
+
+
+
+
+f = open("ali.txt",'r')
+print(f.read())
+
+with open("ali.txt","w") as f:
+    f.write("zilli")
+
+
+
+
+
+f = open("ali.txt",'r')
+print(f.read())
+dizi = ['kirli','ali','veli','deli','']
+for eleman in dizi:
+    with open("ali.txt","a") as f:
+        f.write(eleman)
+        f.write("\n")
+
+print(f.read())
+
+
+
+
+
+
+try:
+    f = open("veli.txt", 'x', encoding='utf-8')
+except:
+    print("dosyazaten mevcut")
+
+
+
+
+
+from yfs import *
+
+print(len(sozluk))
+
+print(sozluk.keys())
+
+
+for x in sozluk:
+    print(x)
+
+
+
+
+
+for x in sozluk.values():
+    print(x)
+
+
+
+
+
+from yfs2 import muhammed
+
+deli = []
+for a in muhammed.key:
+    x=a['date']
+    print(x)
+
+
